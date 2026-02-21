@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safira & Lohany Doces</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f2f6b;
+    color: white;
+}
+
+/* MENU FIXO */
+nav {
+    background: #081c45;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+    margin-top: 100px; /* espaço por causa do menu fixo */
+}
+
+.logo img {
+    width: 400px;
+    max-width: 90%;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    color: #0f2f6b;
+    width: 300px;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+footer {
+    background: #081c45;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<!-- LOGO -->
+<div class="logo">
+    <img src="logo.png" alt="Safira & Lohany Cake">
+</div>
+
+<!-- INÍCIO -->
+<section id="inicio">
+    <h1>Safira & Lohany Doces 💎</h1>
+    <p>Doces feitos com amor, qualidade e muito recheio!</p>
+</section>
+
+<!-- PRODUTOS -->
+<section id="produtos">
+    <h1>Nossos Produtos</h1>
+
+    <div class="produtos">
+
+        <div class="card">
+            <img src="img1.jpeg" alt="Bolo de pote">
+            <h2>Bolo de Pote 🍰</h2>
+            <p>Muito recheio e sabor incrível.</p>
+            <a class="botao" href="https://wa.me/5511985249224?text=Olá,%20quero%20pedir%20um%20bolo%20de%20pote" target="_blank">
+                Pedir
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="img2.jpeg" alt="Mousse">
+            <h2>Mousse no Pote 🍫</h2>
+            <p>Leve, cremoso e delicioso.</p>
+            <a class="botao" href="https://wa.me/5511985249224?text=Olá,%20quero%20pedir%20um%20mousse" target="_blank">
+                Pedir
+            </a>
+        </div>
+
+        <div class="card">
+            <img src="img3.jpeg" alt="Copo da felicidade">
+            <h2>Copo da Felicidade 🥄</h2>
+            <p>Camadas perfeitas de sabor.</p>
+            <a class="botao" href="https://wa.me/5511985249224?text=Olá,%20quero%20pedir%20um%20copo%20da%20felicidade" target="_blank">
+                Pedir
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+    <h1>Contato 📲</h1>
+    <p>Atendemos todo o estado de São Paulo</p>
+    <a class="botao" href="https://wa.me/5511985249224" target="_blank">
+        Falar no WhatsApp
+    </a>
+</section>
+
+<footer>
+    © 2026 Safira & Lohany Doces - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
